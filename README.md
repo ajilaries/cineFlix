@@ -1,16 +1,37 @@
-# cineflix
+# CinFlix 🎬
 
-A new Flutter project.
+CinFlix is a Netflix-style movie browsing application built using Flutter.  
+The app fetches movie data from an external API and displays it in a modern streaming platform UI.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Featured movie banner
+- Trending movies section
+- Popular movies section
+- Top rated movies
+- Horizontal scrolling movie cards
+- Movie detail screen
+- Dark theme UI
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter  
+Dart  
+HTTP Package  
+TMDB API
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Architecture
+
+The project follows a modular structure:
+
+models  
+services  
+screens  
+widgets
+
+## Future Improvements
+
+- Movie search
+- Favorites list
+- Watchlist
+- Trailer playback
