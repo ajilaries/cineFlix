@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
+import '../models/movie_model.dart';
 
 class MovieCard extends StatelessWidget {
-  const MovieCard({super.key});
+
+  final Movie movie;
+
+  const MovieCard({super.key, required this.movie});
 
   @override
   Widget build(BuildContext context) {
@@ -14,7 +18,7 @@ class MovieCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(10),
 
         child: Image.network(
-          "https://image.tmdb.org/t/p/w500/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg",
+          "https://image.tmdb.org/t/p/w500${movie.posterPath}",
           fit: BoxFit.cover,
         ),
       ),
